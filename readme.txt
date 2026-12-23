@@ -1,2 +1,3 @@
 This is a project to learn how to use Git in real situation.
 I will git commit this file to test command in Git.
+We add some new information in this file
