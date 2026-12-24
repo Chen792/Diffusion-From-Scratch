@@ -3,3 +3,4 @@ I will git commit this file to test command in Git.
 We add some new information in this file.
 We add some newer information in this file.
 Test the stage area.
+Test the HEAD area.
