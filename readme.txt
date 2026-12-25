@@ -4,4 +4,4 @@ We add some new information in this file.
 We add some newer information in this file.
 Test the stage area.
 Test the HEAD area.
-Creating a new branch is quick AND simple.
+A new change in master branch.
