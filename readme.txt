@@ -4,3 +4,4 @@ We add some new information in this file.
 We add some newer information in this file.
 Test the stage area.
 Test the HEAD area.
+A new change in dev branch.
