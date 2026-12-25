@@ -6,3 +6,4 @@ Test the stage area.
 Test the HEAD area.
 A new change in master and feature1 branches is conflict.
 A test for Claude in dev.
+Can you see？
