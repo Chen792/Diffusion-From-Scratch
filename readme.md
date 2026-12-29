@@ -1,4 +1,4 @@
-手写LoRA和ControlNet，并进行定性分析。
+code文件夹：手写LoRA和ControlNet，并进行定性分析。
 
 LoRA微调OpenBrush数据集
 <img width="974" height="371" alt="image" src="https://github.com/user-attachments/assets/3f8d96cf-adf8-4105-9209-1e2e0c2991af" />
@@ -11,3 +11,5 @@ ControlNet修正生成图：
 
 生成图：
 <img width="443" height="443" alt="image" src="https://github.com/user-attachments/assets/cc6a6578-6933-46bb-b996-649c67c232bf" />
+
+其余文件：自己手写Diffusion系列：DDIM、DDPM
