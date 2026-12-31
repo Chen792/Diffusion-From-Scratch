@@ -7,7 +7,7 @@ LoRA微调OpenBrush数据集
 ControlNet修正生成图：
 
 |原图|生成图|
-|...|...|
+|:---:|:---:|
 |<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b58e1311-d54d-4ce1-8f9c-2052358445e3" />|<img width="443" height="443" alt="image" src="https://github.com/user-attachments/assets/cc6a6578-6933-46bb-b996-649c67c232bf" />|
 
 其余文件：自己手写Diffusion系列：DDIM、DDPM
