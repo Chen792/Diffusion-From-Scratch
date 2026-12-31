@@ -6,8 +6,11 @@ LoRA微调OpenBrush数据集
 
 ControlNet修正生成图：
 
-|原图|生成图|
-|:---:|:---:|
-|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b58e1311-d54d-4ce1-8f9c-2052358445e3" />|<img width="443" height="443" alt="image" src="https://github.com/user-attachments/assets/cc6a6578-6933-46bb-b996-649c67c232bf" />|
+|原图|参考图|分割图|prompt|生成图|
+|:---:|:---:|:---:|:---:|:---:|
+|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b58e1311-d54d-4ce1-8f9c-2052358445e3" />|<img width="512" height="512" alt="astronaut_openpose_waving" src="https://github.com/user-attachments/assets/ae6e77f2-b8da-4e78-b4c4-2205c82fb086" /> | <img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/38b1eda6-1d2e-4999-9710-dd571b3cddbf" /> | An astronaut riding a white horse in outer space, raising one arm and waving, holding the reins with the other hand, detailed white spacesuit, starry universe, realistic photography | <img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/23fd9b09-a89b-4461-bcb2-9afa87bd93b4" />
+
+
+
 
 其余文件：自己手写Diffusion系列：DDIM、DDPM
